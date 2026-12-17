@@ -2,7 +2,7 @@
 
 Workshop website for **May 17–21, 2027** at Dalian University of Technology.
 
-Adapted from the [previous workshop website](https://jiashunliu.github.io/Analysis_in_Dalian/index.html). Speaker and participant lists, the detailed programme, registration and accommodation arrangements will be announced.
+Adapted from the [previous workshop website](https://jiashunliu.github.io/Analysis_in_Dalian/index.html). Confirmed speakers and their affiliations are listed on the homepage and Participants page. Local participants, the detailed programme, registration and accommodation arrangements will be announced.
 
 This repository contains a buildless static website:
 
