@@ -2,7 +2,7 @@
 
 Workshop website for **May 17–21, 2027** at Dalian University of Technology.
 
-Adapted from the [previous workshop website](https://jiashunliu.github.io/Analysis_in_Dalian/index.html). Confirmed speakers and their affiliations are listed on the homepage and Participants page. Local participants, the detailed programme, registration and accommodation arrangements will be announced.
+Adapted from the [previous workshop website](https://jiashunliu.github.io/Analysis_in_Dalian/index.html). Confirmed speakers and their affiliations, the organizing team, registration requirements and financial support details are listed on the website. Local participants, the detailed programme and hotel booking arrangements will be announced.
 
 This repository contains a buildless static website:
 
@@ -18,4 +18,4 @@ Website address after GitHub Pages is enabled: https://analysis-in-dalian-2027.g
 
 GitHub Pages publishes the repository's `main` branch, `/ (root)` directory.
 
-The reference maps do not confirm the 2027 hotel or meeting locations. The university, address and contact email are carried over from the previous edition and should be confirmed before the final event announcement.
+The reference maps do not confirm the 2027 hotel or meeting locations. The university and address follow the previous edition; the contact, registration and financial support information has been updated for 2027.
