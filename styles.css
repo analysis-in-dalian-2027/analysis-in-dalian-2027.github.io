@@ -93,18 +93,19 @@ a:focus-visible,
 }
 
 .hero {
+    max-width: 2000px;
     margin: 0 auto;
     padding: 72px 20px 90px;
 }
 
 .hero h1 {
     margin: 0;
-    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-size: clamp(2.6rem, 6vw, 4rem);
     line-height: 1.12;
 }
 
 .hero p {
-    max-width: 900px;
+    max-width: 780px;
     margin: 18px auto 0;
 }
 
@@ -120,14 +121,14 @@ a:focus-visible,
 }
 
 main {
-    max-width: 1240px;
+    max-width: 1200px;
     margin: 40px auto;
-    padding: 0 20px;
+    padding: 0;
 }
 
 .panel {
     margin-bottom: 40px;
-    padding: 24px;
+    padding: 20px;
     background: var(--panel);
     box-shadow: var(--shadow);
     border-radius: 8px;
@@ -135,10 +136,8 @@ main {
 }
 
 .panel h2 {
-    margin: 0 0 18px;
     padding-bottom: 10px;
     color: var(--brand-soft);
-    font-size: 2rem;
     border-bottom: 2px solid var(--brand-line);
 }
 
@@ -290,48 +289,30 @@ address {
     margin: 4px 0;
 }
 
+@media (max-width: 900px) {
+    .hero {
+        padding: 60px 20px 72px;
+    }
+}
+
 @media (max-width: 640px) {
-    body {
-        font-size: 16px;
-    }
-
     .nav-shell {
-        padding: 18px 12px 0;
-    }
-
-    .site-nav {
-        gap: 8px;
+        padding-top: 18px;
     }
 
     .site-nav a {
-        padding: 8px 12px;
+        padding: 7px 12px;
         font-size: 0.95rem;
     }
 
-    .hero {
-        padding: 48px 20px 60px;
+    .hero h1 {
+        font-size: 2.2rem;
     }
 
-    .hero .dates {
-        font-size: 1.4rem;
-    }
-
+    .hero p,
+    .hero .dates,
     .hero .location {
-        font-size: 1.1rem;
-    }
-
-    main {
-        margin: 28px auto;
-        padding: 0 14px;
-    }
-
-    .panel {
-        margin-bottom: 28px;
-        padding: 20px 16px;
-    }
-
-    .panel h2 {
-        font-size: 1.6rem;
+        font-size: 1.05rem;
     }
 
     .footer-inner {
