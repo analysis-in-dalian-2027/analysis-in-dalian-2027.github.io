@@ -246,6 +246,16 @@ td {
     color: var(--muted);
 }
 
+.programme-table th,
+.programme-table td {
+    padding: 12px 10px;
+    vertical-align: middle;
+}
+
+.programme-table td {
+    color: var(--ink);
+}
+
 address {
     font-style: normal;
 }
